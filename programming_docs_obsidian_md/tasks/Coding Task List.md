@@ -3,7 +3,7 @@
 
 ### Flutter
 
-- [x] migrate to theme architecture
+- [x] lesson 12 methods or functions in Java
 - [ ] Responsive UI using screen util and bootstrap in movie app
 - [ ] json_serialization application
 - [ ] work on the UI
@@ -11,10 +11,15 @@
 - [ ] **Dart** Generators Function (Verify usefulness)
 - [ ] Hero Widget
 - [ ] Riverpod `ProviderContainer()` & `UncontrolledProviderScope()` for bootstrapping
-- [ ] migrate to obsidian from docx
 
 ---
 
+### Java
+
+- [ ] Functional programming
+- [ ] nullable and null safety
+
+---
 ### Python
 
 - [ ] Start async io and **httpx** for learning
